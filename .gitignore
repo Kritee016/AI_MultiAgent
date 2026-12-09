@@ -1,0 +1,15 @@
+﻿# Secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Run output
+logs/
+
+# Jupyter
+.ipynb_checkpoints/

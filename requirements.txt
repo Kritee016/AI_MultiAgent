@@ -1,0 +1,11 @@
+crewai
+crewai-tools
+chromadb
+langchain-community
+tavily-python
+python-dotenv
+# demo / notebook / sample data
+ipykernel
+nbformat
+reportlab
+pandas

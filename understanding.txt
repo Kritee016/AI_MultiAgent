@@ -1,0 +1,21 @@
+
+My Understanding of the project:
+--------------------------------
+Input: a question, plus a PDF path and a short description of what the PDF covers. The PDF is always required.
+Agent 1, the Router: compares the question with your PDF description and picks pdf or web. It doesn't read the PDF or answer anything.
+Agent 2, the Retriever: is given only the tool the Router picked. It searches, then writes an answer with sources.
+Logging: every step is written to the console and to logs/interactions.jsonl.
+
+
+commands to run the project:
+---------------------------
+
+Run dir to confirm you can see agentic_rag, data, .env and README.md. If (.venv) isn't in your prompt, activate it:
+
+.\.venv\Scripts\Activate.ps1
+
+commands to run the script with inputs:
+
+python -c "from agentic_rag import AgenticRAG; rag = AgenticRAG('data/sample.pdf', 'Agentic RAG, retrieval-augmented generation, embeddings, vector databases and chunking best practices'); r = rag.ask('What is Agentic AI?'); print(r.route, r.answer)"
+
+python -c "from agentic_rag import AgenticRAG; rag = AgenticRAG('data/sample.pdf', 'Agentic RAG, retrieval-augmented generation, embeddings, vector databases and chunking best practices'); r = rag.ask('What chunk size and overlap are recommended?'); print(r.route, r.answer)"
